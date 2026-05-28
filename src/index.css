@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1F4E79;
+  --accent: #2E75B6;
+  --background: #F5F9FD;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+}
+
+/* Remove Vite template-specific layout constraints that fight Tailwind */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100svh;
+  display: block;
+}
+
